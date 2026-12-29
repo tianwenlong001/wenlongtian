@@ -46,78 +46,91 @@ Cloud Storage Security, Cryptography, Blockchain, AI security
 
 
 ### Conference Papers
-1. Dewen Zeng, **Wenlong Tian***, Haozhao Wang, Jianfeng Lu, Weijun Xiao, Zhiyong Xu:
-Ripple Shapley: Data Influence Attribution in One Federated Training Run. AAAI 2026: 28085-28093
+1. Zhixiong Xie, **Wenlong Tian***, Ruixuan Li, Jian Guo, Haozhao Wang, Zhen Ling: Gain-Stealing and Loss-Amplifying: Universal Data Attribution Depletion in Machine Learning with In-Run Data Shapley, in Proceedings of the 34th Network and Distributed System Security (NDSS'27), Seoul, Republic of Korea, March 22-26, 2027
 
-2. Zhixiong Xie, **Wenlong Tian***, Jianfeng Lu, Weijun Xiao, Zhiyong Xu, High-Performance and Secure Jaccard Similarity Estimation for Cloud Storage, Companion Proceedings of the ACM on Web Conference 2025, WWW 2025, Sydney, Australia, April 28th - May 2th, 2025. https://doi.org/10.1145/3701716.3715588
+2. Zhenrui He, **Wenlong Tian***, Dewen Zeng, Zhixiong Xie, Zhiyong Xu, Weijun Xiao: LAOP: Leakage-Aware Output Perturbation for Defending Prompt Stealing Attacks in Real-World Prompt Services.  in Proceedings of the 41th Annual AAAI Conference on Artificial Intelligence (AAAI'27), Canada, Montreal, February 16-23, 2027
+
+3. Chenxi Shen, Beini Chen, Zhongxu Wang, Wenlong Tian, Ruixuan Li: Only What Matters: Task-Driven Information Exposure Minimization for Privacy-Preserving Cloud–Edge LLM Inference. in Proceedings of the 41th Annual AAAI Conference on Artificial Intelligence (AAAI'27), Canada, Montreal, February 16-23, 2027
+
+4. Dewen Zeng, **Wenlong Tian***, Haozhao Wang, Jianfeng Lu, Weijun Xiao, Zhiyong Xu:
+Ripple Shapley: Data Influence Attribution in One Federated Training Run. in Proceedings of the 40th Annual AAAI Conference on Artificial Intelligence (AAAI'26), Singapore, January 20-27, 2026: 28085-28093
+
+5. Zhenyu Cai, Xuming Ye, Wenlong Tian, Ruixuan Li, Haozhao Wang, Jianfeng Lu, Zhenrui He, Zhiyong Xu, Palash Yuvraj Ingle:
+SimPattern: A Novel Byte-Pattern Matching based Chunk Similarity Detection for Post-Deduplication. ICPP 2026: 813-822
+
+6. Yuxuan Chi, Qiong Tao, Wenlong Tian, Jianfeng Lu, Zhiyong Xu, Yaping Wan, Wei Liang, Meikang Qiu:
+A Blockchain-Based Decentralized Trusted Cloud Resource Storage Pricing Incentive Mechanism. KSEM (4) 2026: 115-126
+
+7. Zhixiong Xie, **Wenlong Tian***, Jianfeng Lu, Weijun Xiao, Zhiyong Xu, High-Performance and Secure Jaccard Similarity Estimation for Cloud Storage, Companion Proceedings of the ACM on Web Conference 2025, WWW 2025, Sydney, Australia, April 28th - May 2th, 2025. https://doi.org/10.1145/3701716.3715588
    
-3. Zhihuan Yang,  **Wenlong Tian***, Emma Zhang, Zhiyong Xu. Sec-Reduce: Secure Reduction of Redundant and Similar Data for Cloud Storage based on Zero-Knowledge Proof. The 23rd IEEE International Conference on Trust, Security and Privacy in Computing and Communications, 2024, San Ya, China, 17-21 December, 2024
+8. Zhihuan Yang,  **Wenlong Tian***, Emma Zhang, Zhiyong Xu. Sec-Reduce: Secure Reduction of Redundant and Similar Data for Cloud Storage based on Zero-Knowledge Proof. The 23rd IEEE International Conference on Trust, Security and Privacy in Computing and Communications, 2024, San Ya, China, 17-21 December, 2024
    
-4. Zhihuan Yang,  **Wenlong Tian***, Ruixuan Li, Xuming Ye, Zhiyong Xu. Who Owns the Cloud Data? Exploring a non-interactive way for secure proof of ownership. The 23rd IEEE International Conference on Trust, Security and Privacy in Computing and Communications, 2024, San Ya, China, 17-21 December, 2024
+9. Zhihuan Yang,  **Wenlong Tian***, Ruixuan Li, Xuming Ye, Zhiyong Xu. Who Owns the Cloud Data? Exploring a non-interactive way for secure proof of ownership. The 23rd IEEE International Conference on Trust, Security and Privacy in Computing and Communications, 2024, San Ya, China, 17-21 December, 2024
    
-5. Xin Liu, Zhenxi Tian, **Wenlong Tian*** and Zhiyong Xu. DNA-PRIME: Advanced DNA Sequence Compression through Enhanced Feature Fusion and Weight Hashing. The International Conference on Neural Information Processing (ICONIP), 2024, Auckland, New Zealand, 2-6 December, 2024. 
+10. Xin Liu, Zhenxi Tian, **Wenlong Tian*** and Zhiyong Xu. DNA-PRIME: Advanced DNA Sequence Compression through Enhanced Feature Fusion and Weight Hashing. The International Conference on Neural Information Processing (ICONIP), 2024, Auckland, New Zealand, 2-6 December, 2024. 
 
 
-6. Jinzhao Wang, **Wenlong Tian***, Ruixuan Li, Junwei Tang, Xuming Ye, Yaping Wan, Zhiyong Xu, Sym-Fed: Unleashing the Power of Symmetric Encryption in Cross-Silo Federated Learning. The 22nd IEEE International Conference on Trust, Security and Privacy in Computing and Communications, TrustCom 2023, Exeter, United Kingdom, November 1-3, 2023.
+11. Jinzhao Wang, **Wenlong Tian***, Ruixuan Li, Junwei Tang, Xuming Ye, Yaping Wan, Zhiyong Xu, Sym-Fed: Unleashing the Power of Symmetric Encryption in Cross-Silo Federated Learning. The 22nd IEEE International Conference on Trust, Security and Privacy in Computing and Communications, TrustCom 2023, Exeter, United Kingdom, November 1-3, 2023.
 
-7. Yuqing Geng,**Wenlong Tian***, Ruixuan Li, Weijun Xiao, Chunping Ouyang, Yongbing Liu, Qifei Liu, Jing Li, Xuming Ye and Zhiyong Xu， Context-aware Resemblance Detection based Deduplication Ratio Prediction for Cloud Storage. The 9th IEEE/ACM International Conference on Big Data Computing, Applications and Technologies BDCAT 2022,Vancouver, Washington, USA, December 6-9, 2022.
+12. Yuqing Geng,**Wenlong Tian***, Ruixuan Li, Weijun Xiao, Chunping Ouyang, Yongbing Liu, Qifei Liu, Jing Li, Xuming Ye and Zhiyong Xu， Context-aware Resemblance Detection based Deduplication Ratio Prediction for Cloud Storage. The 9th IEEE/ACM International Conference on Big Data Computing, Applications and Technologies BDCAT 2022,Vancouver, Washington, USA, December 6-9, 2022.
 
-8. Zhigang Xu, Qing Sun, Hongmu Han, Xinhua Dong, Yan Zhongzhen, Zhiqiang Zheng, **Wenlong Tian**, BMTAC: A Decentralized, Auditable, Time-Limited, Multi-Authority Attribute Access Control Scheme in Blockchain Environment. The 19th IEEE International Conference on Ubiquitous Intelligence and Computing, UIC 2022, Haikou, China, December 15-18, 2022
+13. Zhigang Xu, Qing Sun, Hongmu Han, Xinhua Dong, Yan Zhongzhen, Zhiqiang Zheng, **Wenlong Tian**, BMTAC: A Decentralized, Auditable, Time-Limited, Multi-Authority Attribute Access Control Scheme in Blockchain Environment. The 19th IEEE International Conference on Ubiquitous Intelligence and Computing, UIC 2022, Haikou, China, December 15-18, 2022
 
-9. Yue Yuan, Yongbin Liu, Chunping Ouyang, **Wenlong Tian** and Wenlong Fang, 基于一对多关系的多模态虚假新闻检测, China Conference on Knowledge Graph and Semantic Computing, CCKS 2022, QingHuangDao, China, August 24-27, 2022
+14. Yue Yuan, Yongbin Liu, Chunping Ouyang, **Wenlong Tian** and Wenlong Fang, 基于一对多关系的多模态虚假新闻检测, China Conference on Knowledge Graph and Semantic Computing, CCKS 2022, QingHuangDao, China, August 24-27, 2022
 
-10. Baisong Li, **Wenlong Tian***, Ruixuan Li, Weijun Xiao, Zhongming Fu, Xuming Ye, Renjiao Duan, Yusheng Li, Zhiyong Xu: Cross-domain Resemblance Detection based on Meta-learning for Cloud Storage. The 41st IEEE -- International Performance Computing and Communications Conference, IPCCC, 2022, Austin, TX, USA, November 11-13, 2022.
+15. Baisong Li, **Wenlong Tian***, Ruixuan Li, Weijun Xiao, Zhongming Fu, Xuming Ye, Renjiao Duan, Yusheng Li, Zhiyong Xu: Cross-domain Resemblance Detection based on Meta-learning for Cloud Storage. The 41st IEEE -- International Performance Computing and Communications Conference, IPCCC, 2022, Austin, TX, USA, November 11-13, 2022.
 
-11. Xuming Ye, Xiaoye Xue, **Wenlong Tian***, Ruixuan Li, Weijun Xiao, Zhiyong Xu, Yaping Wan: Chunk Content is not Enough: Chunk-Context Aware Resemblance Detection for Deduplication Delta Compression. 31st Data Compression Conference, DCC 2022, Snowbird, UT, USA, March 22-25, 2022. （Accepted） [video](https://sigport.org/documents/chunk-content-not-enough-chunk-context-aware-resemblance-detection-deduplication-delta) , [PDF](/papers/2022DCC.pdf) , [Full Version](https://arxiv.org/abs/2106.01273), [Detailed](https://mooc1-1.chaoxing.com/nodedetailcontroller/visitnodedetail?courseId=225506193&knowledgeId=571996233)
+16. Xuming Ye, Xiaoye Xue, **Wenlong Tian***, Ruixuan Li, Weijun Xiao, Zhiyong Xu, Yaping Wan: Chunk Content is not Enough: Chunk-Context Aware Resemblance Detection for Deduplication Delta Compression. 31st Data Compression Conference, DCC 2022, Snowbird, UT, USA, March 22-25, 2022. （Accepted） [video](https://sigport.org/documents/chunk-content-not-enough-chunk-context-aware-resemblance-detection-deduplication-delta) , [PDF](/papers/2022DCC.pdf) , [Full Version](https://arxiv.org/abs/2106.01273), [Detailed](https://mooc1-1.chaoxing.com/nodedetailcontroller/visitnodedetail?courseId=225506193&knowledgeId=571996233)
 
-12. Xuming Ye, Jia Tang, **Wenlong Tian***, Ruixuan Li, Weijun Xiao, Zhiyong Xu: Fast Variable-Grained Resemblance Data Deduplication For Cloud Storage. IEEE International Conference on Networking, Architecture and Storage, NAS 2021, Riverside, CA, USA, October 24-26, 2021:1-8. [video](/Videos/2021NAS.mp4), [pdf](/papers/2021NAS.pdf), [Detailed](https://mooc1-1.chaoxing.com/nodedetailcontroller/visitnodedetail?courseId=225506193&knowledgeId=571993912)
+17. Xuming Ye, Jia Tang, **Wenlong Tian***, Ruixuan Li, Weijun Xiao, Zhiyong Xu: Fast Variable-Grained Resemblance Data Deduplication For Cloud Storage. IEEE International Conference on Networking, Architecture and Storage, NAS 2021, Riverside, CA, USA, October 24-26, 2021:1-8. [video](/Videos/2021NAS.mp4), [pdf](/papers/2021NAS.pdf), [Detailed](https://mooc1-1.chaoxing.com/nodedetailcontroller/visitnodedetail?courseId=225506193&knowledgeId=571993912)
 
-13.  **Wenlong Tian**, Ruixuan Li, Weijun Xiao, Zhiyong Xu: PTS-Dep: A High-Performance Two-Party Secure Deduplication for Cloud Storage. HPCC/SmartCity/DSS 2018: 700-707  [pdf](/papers/2018HPCC.pdf) 
+18.  **Wenlong Tian**, Ruixuan Li, Weijun Xiao, Zhiyong Xu: PTS-Dep: A High-Performance Two-Party Secure Deduplication for Cloud Storage. HPCC/SmartCity/DSS 2018: 700-707  [pdf](/papers/2018HPCC.pdf) 
 
-14. Dongdong Yue, Ruixuan Li, Yan Zhang, **Wenlong Tian**, Chengyi Peng: Blockchain Based Data Integrity Verification in P2P Cloud Storage. ICPADS 2018: 561-568.
+19. Dongdong Yue, Ruixuan Li, Yan Zhang, **Wenlong Tian**, Chengyi Peng: Blockchain Based Data Integrity Verification in P2P Cloud Storage. ICPADS 2018: 561-568.
 
-15. Huikang Cao, Ruixuan Li, **Wenlong Tian**, Zhiyong Xu, Weijun Xiao: A Practical Accountability Scheme for Oblivious RAM in Cloud Storage. TrustCom/BigDataSE 2018: 397-402. ( Best Paper Award)
+20. Huikang Cao, Ruixuan Li, **Wenlong Tian**, Zhiyong Xu, Weijun Xiao: A Practical Accountability Scheme for Oblivious RAM in Cloud Storage. TrustCom/BigDataSE 2018: 397-402. ( Best Paper Award)
 
-16. **Wenlong Tian**, Ruixuan Li, Zhiyong Xu, Weijun Xiao: Does the content defined chunking really solve the local boundary shift problem? IPCCC 2017: 1-8. [pdf](/papers/2017IPCCC.pdf)
+21. **Wenlong Tian**, Ruixuan Li, Zhiyong Xu, Weijun Xiao: Does the content defined chunking really solve the local boundary shift problem? IPCCC 2017: 1-8. [pdf](/papers/2017IPCCC.pdf)
 
 ### Journal Papers
+1. Zhihuan Yang, Fangying Xiong, **Wenlong Tian***, Zhiyong Xu, Weijun Xiao: SIMAGE-Dedup: Leveraging Semantic Segmentation for Efficient Similar Image Deduplication. Concurrency and Computation: Practice and Experience, 2026, 38(15)
 
-1. Zhenrui He, **Wenlong Tian***, Zhixiong Xie, Dewen Zeng, Jianfeng Lu, Zhiyong Xu, Weijun Xiao, Yaping Wan: Smart-to-Compress: A Predictive and Game-Theoretic Framework for Data Reduction Decisions. IEEE Trans. Cloud Comput. 14(1): 406-418 (2026)
+2. Zhenrui He, **Wenlong Tian***, Zhixiong Xie, Dewen Zeng, Jianfeng Lu, Zhiyong Xu, Weijun Xiao, Yaping Wan: Smart-to-Compress: A Predictive and Game-Theoretic Framework for Data Reduction Decisions. IEEE Transaction on Cloud Computing, 2026, 14(1): 406-418 
 
-2. Zhixiong Xie, **Wenlong Tian***, Ruixuan Li, Jianfeng Lu, Weijun Xiao, Zhiyong Xu:
-Horse-MinHash: High-Performance and Secure Jaccard Similarity Estimation for Cloud Storage. IEEE Trans. Dependable Secur. Comput. 22(6): 6685-6697 (2025)
+3. Zhixiong Xie, **Wenlong Tian***, Ruixuan Li, Jianfeng Lu, Weijun Xiao, Zhiyong Xu:
+Horse-MinHash: High-Performance and Secure Jaccard Similarity Estimation for Cloud Storage. IEEE Transaction on Dependable Secure Computing, 2025, 22(6): 6685-6697 
 
-3. Jinzhao Wang, **Wenlong Tian***, Junwei tang, Xuming Ye, Yaping Wan, Zhiyong Xu: Sym-CS-HFL: A Secure and Efficient Solution for Privacy-Preserving Heterogeneous Federated Learning, Journal of Information Security and Applications.
+4. Jinzhao Wang, **Wenlong Tian***, Junwei tang, Xuming Ye, Yaping Wan, Zhiyong Xu: Sym-CS-HFL: A Secure and Efficient Solution for Privacy-Preserving Heterogeneous Federated Learning, Journal of Information Security and Applications. Journal of Information Security and Applications, 2025, 94: 104253 
 
-4. Zhihuan Yang,  **Wenlong Tian***,  Ruixuan Li,  Xuming Ye,  Zhiyong Xu:Nis-PoW: Non-interactive secure Proof of Ownership for cloud storage, Journal of Systems Architecture, https://doi.org/10.1016/j.sysarc.2025.103538
+5. Zhihuan Yang,  **Wenlong Tian***,  Ruixuan Li,  Xuming Ye,  Zhiyong Xu: Nis-PoW: Non-interactive secure Proof of Ownership for cloud storage, Journal of Systems Architecture, 2025, 168: 103538 
 
-5. Xuming Ye, **Wenlong Tian**, Yaping Wan, Ruixuan Li, Weijun Xiao, Zhiyong Xu: Context-aware resemblance detection for data deduplication with neural network, Engineering Applications of Artificial Intelligence, 2025,144 (110116), 0952-1976
+6. Xuming Ye, **Wenlong Tian**, Yaping Wan, Ruixuan Li, Weijun Xiao, Zhiyong Xu: Context-aware resemblance detection for data deduplication with neural network, Engineering Applications of Artificial Intelligence, 2025,144 (110116), 0952-1976
    
-6. Dewen Zeng, **Wenlong Tian**, Tingting He, Ruixuan Li, Xuming Ye, Weijun Xiao, Zhiyong Xu.IBNR-RD: Intra-Block Neighborhood Relationship-Based Resemblance Detection for High-Performance Multi-Node Post-Deduplication. IEEE Transactions on Cloud Computing, 2025,13(1): 118-129.
+7. Dewen Zeng, **Wenlong Tian**, Tingting He, Ruixuan Li, Xuming Ye, Weijun Xiao, Zhiyong Xu.IBNR-RD: Intra-Block Neighborhood Relationship-Based Resemblance Detection for High-Performance Multi-Node Post-Deduplication. IEEE Transactions on Cloud Computing, 2025,13(1): 118-129.
 
-7. **Wenlong Tian**, Jian Guo, Zhiyong  Xu, Ruixuan Li, Weijun Xiao. PEO-Store: Delegation-Proof based Oblivious Storage with Secure Redundancy Elimination.  IEEE Transactions on Dependable and Secure Computing, 2024, 21(5): 4815-4826. doi:10.1109/TDSC.2024.3361450.
+8. **Wenlong Tian**, Jian Guo, Zhiyong  Xu, Ruixuan Li, Weijun Xiao. PEO-Store: Delegation-Proof based Oblivious Storage with Secure Redundancy Elimination.  IEEE Transactions on Dependable and Secure Computing, 2024, 21(5): 4815-4826. doi:10.1109/TDSC.2024.3361450.
 
-8. **Wenlong Tian**, Qi Liu, Ruixuan Li, Zhiyong  Xu,Yan  Zhang, Yongfeng Huang. A Blockchain-based Secure Searching Strategy for Metadata in Mobile Edge Computing. IEEE Internet of Things Journal, 2023, 10(22): 19795-19809 (2023), doi:10.1109/JIOT.2023.3282043 
+9. **Wenlong Tian**, Qi Liu, Ruixuan Li, Zhiyong  Xu,Yan  Zhang, Yongfeng Huang. A Blockchain-based Secure Searching Strategy for Metadata in Mobile Edge Computing. IEEE Internet of Things Journal, 2023, 10(22): 19795-19809 (2023), doi:10.1109/JIOT.2023.3282043 
 
-9. 阳智欢，田纹龙，何婷婷，叶旭明，唐佳，上下文语义嵌入的变粒度云存储相似数据去重技术，计算机技术与发展, 2024（已录用）
+10. 阳智欢，田纹龙，何婷婷，叶旭明，唐佳，上下文语义嵌入的变粒度云存储相似数据去重技术，计算机技术与发展, 2024（已录用）
 
-10. **Wenlong Tian**, Ruixuan Li, Zhiyong Xu, Weijun Xiao. Loco-Store Locality-Based Oblivious Data  Storage. IEEE Transactions on Dependable and Secure Computing, 2022, 19(2): 1395-1406 (2022) [pdf](/papers/2022TDSC.pdf)
+11. **Wenlong Tian**, Ruixuan Li, Zhiyong Xu, Weijun Xiao. Loco-Store Locality-Based Oblivious Data  Storage. IEEE Transactions on Dependable and Secure Computing, 2022, 19(2): 1395-1406 (2022) [pdf](/papers/2022TDSC.pdf)
 
-11. **Wenlong Tian**, Ruixuan Li,  Zhiyong Xu: TSS: A Two-party Secure Server-Aid Chunking Algorithm. Concurrency and Computation: Practice and Experience, 2022, 34(12):e6577 
+12. **Wenlong Tian**, Ruixuan Li,  Zhiyong Xu: TSS: A Two-party Secure Server-Aid Chunking Algorithm. Concurrency and Computation: Practice and Experience, 2022, 34(12):e6577 
 
-12. Zhigang Xu, Shiguang Zhang, Hongmu Han, Xinhua Dong, Zhiqiang Zheng, Haitao Wang, **Wenlong Tian**, Blockchain-Aided Searchable Encryption-Based Two-Way Attribute Access Control Research, Security and Communication Networks, (Accepted)
+13. Zhigang Xu, Shiguang Zhang, Hongmu Han, Xinhua Dong, Zhiqiang Zheng, Haitao Wang, **Wenlong Tian**, Blockchain-Aided Searchable Encryption-Based Two-Way Attribute Access Control Research, Security and Communication Networks, (Accepted)
 
-13.  **Wenlong Tian**, Ruixuan Li, Cheng-Zhong Xu, Zhiyong Xu:Sed-Dedup: An efficient secure deduplication system with data modifications. Concurrency and Computation: Practice and Experience, 2021, 33(15):e5350 [pdf](/papers/2021CCPE.pdf) 
+14.  **Wenlong Tian**, Ruixuan Li, Cheng-Zhong Xu, Zhiyong Xu:Sed-Dedup: An efficient secure deduplication system with data modifications. Concurrency and Computation: Practice and Experience, 2021, 33(15):e5350 [pdf](/papers/2021CCPE.pdf) 
 
-14.  **田纹龙**, 刘征海, 刘洋. 面向专业认证的UML建模语言课程教学改革研究[J]. 教育信息化论坛, 2022, 6(3):3.
+15.  **田纹龙**, 刘征海, 刘洋. 面向专业认证的UML建模语言课程教学改革研究[J]. 教育信息化论坛, 2022, 6(3):3.
 
-15.  Huikang Cao, Ruixuan Li, **Wenlong Tian**, Zhiyong Xu, Weijun Xiao:Blockchain-based accountability for multi-party oblivious RAM. Journal of Parallel and Distributed Computing, 2020, 137:224-237. (co-first Author) [pdf](/papers/2020JPDC_ORAM.pdf)
+16.  Huikang Cao, Ruixuan Li, **Wenlong Tian**, Zhiyong Xu, Weijun Xiao:Blockchain-based accountability for multi-party oblivious RAM. Journal of Parallel and Distributed Computing, 2020, 137:224-237. (co-first Author) [pdf](/papers/2020JPDC_ORAM.pdf)
 
-16. Dongdong Yue, Ruixuan Li, Yan Zhang, **Wenlong Tian**, Yongfeng Huang:Blockchain-based verification framework for data integrity in edge-cloud storage. Journal of Parallel and Distributed Computing, 2020, 146:1-14 [pdf](/papers/2020_JPDC_Blockchain.pdf)
+17. Dongdong Yue, Ruixuan Li, Yan Zhang, **Wenlong Tian**, Yongfeng Huang:Blockchain-based verification framework for data integrity in edge-cloud storage. Journal of Parallel and Distributed Computing, 2020, 146:1-14 [pdf](/papers/2020_JPDC_Blockchain.pdf)
 
-17. 何婷婷，**田纹龙**: 云环境下教师学习共同体的隐私保护--基于ORAM与群签名的融合技术. 现代教育技术, 2019, 000(001):79-85. (CSSCI)
+18. 何婷婷，**田纹龙**: 云环境下教师学习共同体的隐私保护--基于ORAM与群签名的融合技术. 现代教育技术, 2019, 000(001):79-85. (CSSCI)
 
-18. Shuoyi Zhao, Ruixuan Li, **Wenlong Tian**, Weijun Xiao, Xinhua Dong, Dongjie Liao, Samee U. Khan, Keqin Li:Divide-and-conquer approach for solving singular value decomposition based on MapReduce. Concurrency and Computation: Practice and Experience, 2016, 28(2):331-350  [pdf](/papers/2016CCPE.pdf)
+19. Shuoyi Zhao, Ruixuan Li, **Wenlong Tian**, Weijun Xiao, Xinhua Dong, Dongjie Liao, Samee U. Khan, Keqin Li:Divide-and-conquer approach for solving singular value decomposition based on MapReduce. Concurrency and Computation: Practice and Experience, 2016, 28(2):331-350  [pdf](/papers/2016CCPE.pdf)
 
 ### Science Awards
 2024，基于云链融合的遗忘型跨域医疗大数据相似消冗，湖南省计算机学会科学技术奖，三等奖
@@ -132,6 +145,8 @@ Horse-MinHash: High-Performance and Secure Jaccard Similarity Estimation for Clo
 
 ### Teaching Reform Records
 湖南省普通高校教师教学创新大赛，产教融合组，二等奖，2026
+
+湖南省研究生网络空间安全创新大赛，优秀指导教师，2026
 
 湖南省普通高校青年骨干教师培养对象，2025
 
@@ -177,6 +192,12 @@ Horse-MinHash: High-Performance and Secure Jaccard Similarity Estimation for Clo
 | 2025年秋季| ASP.Net程序设计L| 本23软留01班| 32学时|
 | 2026年春季| 软件需求分析与系统建模| 本24鸿蒙01班| 48学时|
 | 2026年春季| 软件需求分析与系统建模| 本24软创01班| 48学时|
+| 2026年秋季| 计算与人工智能| 本26核特岗[1-2]班| 64学时|
+| 2026年秋季| 网络空间安全导论| 本26网安[1-2]班| 24学时|
+| 2026年秋季| 计算与人工智能概论| 本26级机械（核创）[1-2]班| 32学时|
+| 2026年秋季| 后端开发技术| 本24软工[3-4]班，本24软创1班| 32学时|
+| 2026年秋季| 后端开发技术| 本24软工[1-2]班，本24鸿蒙1班| 32学时|
+| 2027年春季| 软件需求分析与系统建模| 本25鸿蒙1班，本25软创1班| 48学时|
 
 
 ### Patents
