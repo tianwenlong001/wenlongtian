@@ -31,6 +31,8 @@ Traditional Storage, Secure Storage, Blockchain, AI security, Cryptography
 9. Zhenyu Cai, Xuming Ye, **Wenlong Tian***, Ruixuan Li, Haozhao Wang, Jianfeng Lu, Zhenrui He, Zhiyong Xu, Palash Yuvraj Ingle:
 SimPattern: A Novel Byte-Pattern Matching based Chunk Similarity Detection for Post-Deduplication. ICPP 2026: 813-822
 
+10. Jie Hu, Zhenrui He, Wenlong Tian, Zhiyong Xu and Weijun Xiao CoVa: A Unified Cost‑Value Guided Caching Scheme for SSD‑SMR Storage. 18th International Conference on Networking, Architecture, and Storage (NAS 2026) Wuhan, China, October 30-November 1, 2026
+
 [superstar link](https://mooc1.chaoxing.com/course-ans/courseportal/225506193.html?edit=true)
 
 ### Grants Hosted by My Students
