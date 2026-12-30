@@ -55,10 +55,10 @@ Cloud Storage Security, Cryptography, Blockchain, AI security
 4. Dewen Zeng, **Wenlong Tian***, Haozhao Wang, Jianfeng Lu, Weijun Xiao, Zhiyong Xu:
 Ripple Shapley: Data Influence Attribution in One Federated Training Run. in Proceedings of the 40th Annual AAAI Conference on Artificial Intelligence (AAAI'26), Singapore, January 20-27, 2026: 28085-28093
 
-5. Zhenyu Cai, Xuming Ye, Wenlong Tian, Ruixuan Li, Haozhao Wang, Jianfeng Lu, Zhenrui He, Zhiyong Xu, Palash Yuvraj Ingle:
+5. Zhenyu Cai, Xuming Ye, **Wenlong Tian***, Ruixuan Li, Haozhao Wang, Jianfeng Lu, Zhenrui He, Zhiyong Xu, Palash Yuvraj Ingle:
 SimPattern: A Novel Byte-Pattern Matching based Chunk Similarity Detection for Post-Deduplication. ICPP 2026: 813-822
 
-6. Yuxuan Chi, Qiong Tao, Wenlong Tian, Jianfeng Lu, Zhiyong Xu, Yaping Wan, Wei Liang, Meikang Qiu:
+6. Yuxuan Chi, Qiong Tao, **Wenlong Tian***, Jianfeng Lu, Zhiyong Xu, Yaping Wan, Wei Liang, Meikang Qiu:
 A Blockchain-Based Decentralized Trusted Cloud Resource Storage Pricing Incentive Mechanism. KSEM (4) 2026: 115-126
 
 7. Zhixiong Xie, **Wenlong Tian***, Jianfeng Lu, Weijun Xiao, Zhiyong Xu, High-Performance and Secure Jaccard Similarity Estimation for Cloud Storage, Companion Proceedings of the ACM on Web Conference 2025, WWW 2025, Sydney, Australia, April 28th - May 2th, 2025. https://doi.org/10.1145/3701716.3715588
